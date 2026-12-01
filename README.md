@@ -14,18 +14,18 @@ ik ga iet
 
 ## Conceptschets
 
-Titel: droplets
+Titel: hunters
 
 Genre: peggle
 
 ## Beschrijving
-
+het doel is om de monster te doden maar er zijn stenen die de weg blockeren dus je kan je zwaard gooie en dan kan je hem raken maar de monster kan jou ook doden dus je strijd tegen hem maar het map draai steeds om je te raken
 
 ## Gameplaykern
-- **Bal:** een masker
-- **Targets / bumps:** regendroplets
+- **Bal:** een wapen
+- **Targets / bumps:** stenen
 - **Score:** als het de doel
-- **Doel:**   om zoveel mogelijk punten te krijgen
+- **Doel:**   om de monster te doden
 
 ## Stijl en sfeer
 
