@@ -28,7 +28,8 @@ het doel is om de monster te doden maar er zijn stenen die de weg blockeren dus 
 - **Doel:**   om de monster te doden
 
 ## Stijl en sfeer
-
+ ik will een adventure achtig spel 
+ en ik dit misschien voor vrienden maken
 
 ## Structuur van het level
 - **Bovenaan:** 
@@ -38,6 +39,8 @@ het doel is om de monster te doden maar er zijn stenen die de weg blockeren dus 
 SCHETS
 
 ---
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/194d3484-0c6b-44eb-a515-1466b98e7b30" />
+
 
 ## Wekelijkse voortgang en reflectie
 
